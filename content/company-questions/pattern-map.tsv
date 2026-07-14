@@ -1,0 +1,276 @@
+slug	pattern
+two-sum	Arrays & Hashing
+contains-duplicate	Arrays & Hashing
+valid-anagram	Arrays & Hashing
+group-anagrams	Arrays & Hashing
+top-k-frequent-elements	Heap / Top-K
+encode-and-decode-strings	Design / Strings
+product-of-array-except-self	Prefix Sum
+valid-sudoku	Arrays & Hashing
+longest-consecutive-sequence	Arrays & Hashing
+concatenation-of-array	Arrays & Hashing
+valid-palindrome	Two Pointers
+two-sum-ii-input-array-is-sorted	Two Pointers
+3sum	Two Pointers
+3sum-closest	Two Pointers
+container-with-most-water	Two Pointers
+trapping-rain-water	Two Pointers / Stack / DP
+merge-sorted-array	Two Pointers
+best-time-to-buy-and-sell-stock	Sliding Window
+longest-substring-without-repeating-characters	Sliding Window
+longest-repeating-character-replacement	Sliding Window
+permutation-in-string	Sliding Window
+minimum-window-substring	Sliding Window
+sliding-window-maximum	Sliding Window / Monotonic Deque
+valid-parentheses	Stack
+min-stack	Stack
+evaluate-reverse-polish-notation	Stack
+generate-parentheses	Backtracking / Stack
+daily-temperatures	Monotonic Stack
+car-fleet	Monotonic Stack
+largest-rectangle-in-histogram	Monotonic Stack
+basic-calculator	Stack / Parsing
+basic-calculator-ii	Stack / Parsing
+maximum-frequency-stack	Stack / Hashing
+binary-search	Binary Search
+search-a-2d-matrix	Binary Search
+koko-eating-bananas	Binary Search
+find-minimum-in-rotated-sorted-array	Binary Search
+search-in-rotated-sorted-array	Binary Search
+time-based-key-value-store	Binary Search / Hashing
+median-of-two-sorted-arrays	Binary Search
+split-array-largest-sum	Binary Search / Greedy
+snapshot-array	Binary Search / Hashing
+random-pick-with-weight	Prefix Sum / Binary Search
+reverse-integer	Math
+reverse-linked-list	Linked List
+merge-two-sorted-lists	Linked List
+reorder-list	Linked List
+remove-nth-node-from-end-of-list	Linked List
+copy-list-with-random-pointer	Linked List
+add-two-numbers	Linked List
+linked-list-cycle	Fast & Slow Pointers
+find-the-duplicate-number	Fast & Slow Pointers
+middle-of-the-linked-list	Fast & Slow Pointers
+lru-cache	Design (Hash + DLL)
+lfu-cache	Design (Hash + DLL)
+merge-k-sorted-lists	Heap / Linked List
+reverse-nodes-in-k-group	Linked List
+rotate-list	Linked List
+invert-binary-tree	Trees (DFS/BFS)
+maximum-depth-of-binary-tree	Trees (DFS/BFS)
+diameter-of-binary-tree	Trees (DFS/BFS)
+balanced-binary-tree	Trees (DFS/BFS)
+same-tree	Trees (DFS/BFS)
+subtree-of-another-tree	Trees (DFS/BFS)
+lowest-common-ancestor-of-a-binary-search-tree	Trees (DFS/BFS)
+binary-tree-level-order-traversal	Trees (DFS/BFS)
+binary-tree-right-side-view	Trees (DFS/BFS)
+count-good-nodes-in-binary-tree	Trees (DFS/BFS)
+validate-binary-search-tree	Trees (DFS/BFS)
+kth-smallest-element-in-a-bst	Trees (DFS/BFS)
+construct-binary-tree-from-preorder-and-inorder-traversal	Trees (DFS/BFS)
+binary-tree-maximum-path-sum	Trees (DFS/BFS)
+serialize-and-deserialize-binary-tree	Trees / Design
+implement-trie-prefix-tree	Trie
+design-add-and-search-words-data-structure	Trie / Backtracking
+word-search-ii	Trie / Backtracking / Matrix
+design-search-autocomplete-system	Trie / Heap / Design
+kth-largest-element-in-a-stream	Heap / Top-K
+last-stone-weight	Heap / Top-K
+k-closest-points-to-origin	Heap / Top-K
+kth-largest-element-in-an-array	Heap / Top-K
+task-scheduler	Heap / Greedy
+design-twitter	Heap / Design
+find-median-from-data-stream	Two Heaps
+subsets	Backtracking
+combination-sum	Backtracking
+permutations	Backtracking
+subsets-ii	Backtracking
+combination-sum-ii	Backtracking
+word-search	Backtracking / Matrix
+palindrome-partitioning	Backtracking
+letter-combinations-of-a-phone-number	Backtracking
+n-queens	Backtracking
+number-of-islands	Graph (DFS/BFS/Matrix)
+max-area-of-island	Graph (DFS/BFS/Matrix)
+clone-graph	Graph (DFS/BFS)
+walls-and-gates	Graph (BFS/Matrix)
+rotting-oranges	Graph (BFS/Matrix)
+pacific-atlantic-water-flow	Graph (DFS/Matrix)
+surrounded-regions	Graph (DFS/Matrix)
+course-schedule	Graph (Topological Sort)
+course-schedule-ii	Graph (Topological Sort)
+graph-valid-tree	Graph / Union-Find
+number-of-connected-components-in-an-undirected-graph	Graph / Union-Find
+redundant-connection	Union-Find
+word-ladder	Graph (BFS)
+alien-dictionary	Graph (Topological Sort)
+accounts-merge	Union-Find / Hashing
+evaluate-division	Graph / Union-Find
+network-delay-time	Shortest Path (Dijkstra)
+reconstruct-itinerary	Graph (Eulerian / Backtracking)
+min-cost-to-connect-all-points	Graph (MST)
+swim-in-rising-water	Shortest Path / Binary Search
+cheapest-flights-within-k-stops	Shortest Path (Bellman-Ford)
+longest-increasing-path-in-a-matrix	Graph / DP (Memo)
+web-crawler	Graph (BFS) / Concurrency
+web-crawler-multithreaded	Graph (BFS) / Concurrency
+climbing-stairs	DP (1-D)
+min-cost-climbing-stairs	DP (1-D)
+house-robber	DP (1-D)
+house-robber-ii	DP (1-D)
+longest-palindromic-substring	DP (1-D)
+palindromic-substrings	DP (1-D)
+decode-ways	DP (1-D)
+coin-change	DP (1-D)
+maximum-product-subarray	DP (1-D)
+word-break	DP (1-D)
+longest-increasing-subsequence	DP (1-D)
+partition-equal-subset-sum	DP (1-D)
+minimum-falling-path-sum	DP (2-D)
+unique-paths	DP (2-D)
+longest-common-subsequence	DP (2-D)
+best-time-to-buy-and-sell-stock-with-cooldown	DP (2-D)
+coin-change-ii	DP (2-D)
+target-sum	DP (2-D)
+interleaving-string	DP (2-D)
+edit-distance	DP (2-D)
+distinct-subsequences	DP (2-D)
+burst-balloons	DP (2-D)
+regular-expression-matching	DP (2-D)
+maximum-subarray	Greedy (Kadane)
+jump-game	Greedy
+jump-game-ii	Greedy
+gas-station	Greedy
+hand-of-straights	Greedy
+merge-triplets-to-form-target-triplet	Greedy
+partition-labels	Greedy
+valid-parenthesis-string	Greedy
+insert-interval	Intervals
+merge-intervals	Intervals
+non-overlapping-intervals	Intervals
+meeting-rooms	Intervals
+meeting-rooms-ii	Intervals / Heap
+minimum-interval-to-include-each-query	Intervals / Heap
+rotate-image	Matrix / Math
+spiral-matrix	Matrix / Simulation
+set-matrix-zeroes	Matrix
+happy-number	Fast & Slow Pointers / Math
+plus-one	Math
+pow-x-n	Math / Binary Exponentiation
+multiply-strings	Math / Strings
+detect-squares	Hashing / Geometry
+single-number	Bit Manipulation
+number-of-1-bits	Bit Manipulation
+counting-bits	Bit Manipulation / DP
+reverse-bits	Bit Manipulation
+missing-number	Bit Manipulation
+sum-of-two-integers	Bit Manipulation
+insert-delete-getrandom-o1	Design (Hash + Array) / Randomized
+shuffle-an-array	Randomized (Fisher-Yates)
+linked-list-random-node	Randomized (Reservoir)
+flatten-nested-list-iterator	Stack / Design (Iterator)
+simplify-path	Stack / Parsing
+design-memory-allocator	Design / Simulation
+exclusive-time-of-functions	Stack / Design
+find-duplicate-file-in-system	Hashing / Strings
+merge-strings-alternately	Two Pointers / Strings
+rotate-string	Strings
+majority-element	Arrays & Hashing
+subarray-sum-equals-k	Prefix Sum
+range-sum-query-immutable	Prefix Sum
+range-sum-query-2d-immutable	Prefix Sum
+find-pivot-index	Prefix Sum
+contiguous-array	Prefix Sum
+move-zeroes	Two Pointers
+remove-element	Two Pointers
+remove-duplicates-from-sorted-array	Two Pointers
+sort-colors	Two Pointers
+squares-of-a-sorted-array	Two Pointers
+max-consecutive-ones-iii	Sliding Window
+longest-subarray-of-1s-after-deleting-one-element	Sliding Window
+fruit-into-baskets	Sliding Window
+minimum-size-subarray-sum	Sliding Window
+subarrays-with-k-different-integers	Sliding Window
+decode-string	Stack / Parsing
+asteroid-collision	Stack
+next-greater-element-i	Monotonic Stack
+next-greater-element-ii	Monotonic Stack
+online-stock-span	Monotonic Stack
+maximal-rectangle	Monotonic Stack / DP
+find-first-and-last-position-of-element-in-sorted-array	Binary Search
+find-peak-element	Binary Search
+search-insert-position	Binary Search
+first-bad-version	Binary Search
+capacity-to-ship-packages-within-d-days	Binary Search / Greedy
+find-k-th-smallest-pair-distance	Binary Search
+sqrtx	Binary Search / Math
+rotate-array	Arrays & Hashing
+next-permutation	Arrays / Two Pointers
+first-missing-positive	Arrays & Hashing
+longest-common-prefix	Strings
+roman-to-integer	Math
+integer-to-roman	Math
+string-to-integer-atoi	Strings / Parsing
+add-binary	Math / Bit Manipulation
+add-strings	Math / Strings
+valid-number	Strings / Parsing
+group-shifted-strings	Hashing / Strings
+zigzag-conversion	Strings / Simulation
+text-justification	Strings / Simulation
+palindrome-number	Math
+power-of-two	Bit Manipulation
+power-of-three	Math
+pascals-triangle	DP (1-D)
+maximum-sum-of-3-non-overlapping-subarrays	DP / Prefix Sum
+unique-binary-search-trees	DP (1-D)
+perfect-squares	DP (1-D)
+integer-break	DP (1-D)
+delete-and-earn	DP (1-D)
+paint-house	DP (1-D)
+maximal-square	DP (2-D)
+dungeon-game	DP (2-D)
+cherry-pickup	DP (2-D)
+minimum-path-sum	DP (2-D)
+triangle	DP (2-D)
+russian-doll-envelopes	DP / Binary Search
+stone-game	DP (2-D)
+partition-to-k-equal-sum-subsets	Backtracking / DP
+sudoku-solver	Backtracking
+restore-ip-addresses	Backtracking
+combinations	Backtracking
+generalized-abbreviation	Backtracking
+find-all-anagrams-in-a-string	Sliding Window
+minimum-remove-to-make-valid-parentheses	Stack / Strings
+longest-valid-parentheses	Stack / DP
+shortest-path-in-binary-matrix	Graph (BFS)
+shortest-path-in-a-grid-with-obstacles-elimination	Graph (BFS)
+01-matrix	Graph (BFS/Matrix)
+is-graph-bipartite	Graph (BFS/DFS)
+find-eventual-safe-states	Graph (Topological Sort)
+minimum-height-trees	Graph (Topological Sort)
+critical-connections-in-a-network	Graph (Tarjan)
+making-a-large-island	Union-Find / Matrix
+number-of-provinces	Union-Find
+sliding-puzzle	Graph (BFS)
+open-the-lock	Graph (BFS)
+design-hashmap	Design
+design-hashset	Design
+design-circular-queue	Design
+design-tic-tac-toe	Design
+design-underground-system	Design / Hashing
+design-file-system	Design / Trie
+logger-rate-limiter	Design / Hashing
+hit-counter	Design / Queue
+moving-average-from-data-stream	Design / Queue
+kth-largest-element-in-an-array	Heap / Quickselect
+top-k-frequent-words	Heap / Top-K
+sort-characters-by-frequency	Heap / Hashing
+reorganize-string	Heap / Greedy
+ipo	Heap / Greedy
+minimum-number-of-refueling-stops	Heap / Greedy
+employee-free-time	Intervals / Heap
+my-calendar-i	Intervals
+car-pooling	Intervals / Prefix Sum
+the-skyline-problem	Heap / Intervals
