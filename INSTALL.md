@@ -2,11 +2,11 @@
 
 Self-contained Claude Code skill: tutor (`SKILL.md`) + all content (`content/`) travel together. Works on any Mac.
 
-## Install (30 seconds)
-1. Unzip.
-2. `mkdir -p ~/.claude/skills && mv interview-tutor ~/.claude/skills/`
-   Layout: `~/.claude/skills/interview-tutor/{SKILL.md, INSTALL.md, content/}`
-3. Open Claude Code anywhere → say **"Tutor me."**
+## Install (one command)
+```bash
+git clone https://github.com/harish-nair-ai/interview-tutor ~/.claude/skills/interview-tutor
+```
+Then open Claude Code anywhere → say **"Tutor me."**
 
 ## Notes
 - State (progress-tracker.md, review-queue.md) lives in `content/` and persists there.
